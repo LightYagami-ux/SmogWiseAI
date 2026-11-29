@@ -1,0 +1,6 @@
+{
+  "name": "Airwise — Daily Smog & Routine Assistant",
+  "description": "Daily inversion, indoor air quality, and low-emission family routine assistant for valley smog days.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
